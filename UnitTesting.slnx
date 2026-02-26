@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EMR.Tests/EMR.Tests.csproj" />
+  <Project Path="EMR/EMR.csproj" />
+</Solution>
